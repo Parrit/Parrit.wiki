@@ -1,2 +1,4 @@
-Welcome to the Parrit wiki!
+# Hi. Welcome to the Parrit wiki! 👋
+
+
 
